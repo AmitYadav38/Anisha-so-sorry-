@@ -1,0 +1,314 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sorry Anisha ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+    font-family: 'Trebuchet MS', sans-serif;
+    background: linear-gradient(135deg,#ffd6e7,#ffe8f0,#ffc4d6);
+    color: #7b2449;
+    overflow-x: hidden;
+}
+
+section {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 30px 18px;
+    text-align: center;
+}
+
+h1 {
+    font-size: clamp(35px,8vw,60px);
+    color: #d81b60;
+    margin: 20px 0;
+}
+
+h2 {
+    color: #c2185b;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.card {
+    width: min(92%,650px);
+    background: rgba(255,255,255,.75);
+    border-radius: 28px;
+    padding: 35px 25px;
+    box-shadow: 0 10px 35px #b52b6040;
+    backdrop-filter: blur(10px);
+}
+
+.emoji {
+    font-size: 75px;
+    margin: 15px;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    50% { transform: translateY(-12px); }
+}
+
+button {
+    padding: 14px 25px;
+    border: none;
+    border-radius: 30px;
+    background: #e91e63;
+    color: white;
+    font-size: 16px;
+    margin: 15px 5px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+button:hover {
+    transform: scale(1.08);
+    background: #ad1457;
+}
+
+.secondary {
+    background: white;
+    color: #c2185b;
+    border: 2px solid #e91e63;
+}
+
+.heart {
+    position: fixed;
+    bottom: -40px;
+    font-size: 22px;
+    pointer-events: none;
+    animation: float 6s linear forwards;
+    z-index: 5;
+}
+
+@keyframes float {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+.message {
+    display: none;
+    margin-top: 25px;
+    padding: 20px;
+    background: #fff0f5;
+    border-radius: 20px;
+    animation: show .7s ease;
+}
+
+@keyframes show {
+    from {opacity:0;transform:scale(.8)}
+    to {opacity:1;transform:scale(1)}
+}
+
+.highlight {
+    color: #e91e63;
+    font-weight: bold;
+}
+
+footer {
+    background: #ad1457;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+@media(max-width:500px) {
+    p {font-size:16px}
+    .card {padding:28px 18px}
+}
+</style>
+</head>
+
+<body>
+
+<!-- FIRST PAGE -->
+<section>
+    <div class="emoji">🥺💗</div>
+
+    <h1>Hey Anisha!</h1>
+
+    <p>
+        Ek minute madam ji... 😢
+        <br>
+        Aapke liye ek special explanation hai.
+        <br>
+        Please poori website dekhna! ❤️
+    </p>
+
+    <button onclick="go('explanation')">
+        Open My Explanation 💌
+    </button>
+</section>
+
+<!-- EXPLANATION -->
+<section id="explanation">
+    <div class="card">
+        <div class="emoji">🙋‍♂️</div>
+
+        <h2>Sabse Pehle Ek Baat Suno!</h2>
+
+        <p>
+            Anisha, main apne ek dost se baat kar raha tha...
+            <br><br>
+            Aur haan, woh bhi <span class="highlight">ladka hi hai! 😂</span>
+            <br><br>
+            Is beech tumhare 3-4 messages/calls
+            mujhse miss ho gaye.
+            <br><br>
+            Lekin iska matlab ye bilkul nahi tha
+            ki main tumhe jaan-bujhkar ignore kar raha tha.
+        </p>
+
+        <button onclick="go('sorry')">
+            Aage Bhi Suno ❤️
+        </button>
+    </div>
+</section>
+
+<!-- SORRY PAGE -->
+<section id="sorry">
+    <div class="card">
+        <div class="emoji">🧸🌷</div>
+
+        <h2>I'm Really Sorry, Anisha!</h2>
+
+        <p>
+            Mujhe samajh aa raha hai ki tumhe bura laga hoga.
+            <br><br>
+            Shayad tum wait kar rahi thi aur main
+            tumhare messages nahi dekh paya.
+            <br><br>
+            Galti meri thi ki main tumhe time par
+            reply nahi kar paya.
+            <br><br>
+            Par please ye mat sochna ki tumhari
+            baat mere liye important nahi hai.
+        </p>
+
+        <button onclick="go('promise')">
+            Ek Promise Hai 🤞
+        </button>
+    </div>
+</section>
+
+<!-- PROMISE -->
+<section id="promise">
+    <div class="card">
+        <div class="emoji">🤞❤️</div>
+
+        <h2>Ek Chhota Sa Promise</h2>
+
+        <p>
+            Aage se agar main kisi kaam mein busy hua,
+            toh tumhe bata dunga.
+            <br><br>
+            Tumhare messages ko bina bataye
+            ignore nahi karunga.
+            <br><br>
+            Aur haan, tum naraz ho toh tumhari baat
+            bhi poori sununga. 😊
+        </p>
+
+        <button onclick="go('surprise')">
+            Last Surprise 🎁
+        </button>
+    </div>
+</section>
+
+<!-- FINAL SURPRISE -->
+<section id="surprise">
+    <div class="card">
+        <div class="emoji">💖🌹</div>
+
+        <h2>Ek Last Baat, Anisha!</h2>
+
+        <p>
+            Dosti apni jagah hai,
+            aur tumhari importance apni jagah.
+            <br><br>
+            Ek chhoti si misunderstanding ki wajah se
+            itna gussa mat ho.
+            <br><br>
+            <span class="highlight">
+                I'm Sorry! ❤️
+            </span>
+        </p>
+
+        <button onclick="showMessage()">
+            Click For A Smile 😊
+        </button>
+
+        <div class="message" id="finalMessage">
+            <h2>Smile Please! 🌸</h2>
+            <p>
+                Ab gussa thoda kam hua?
+                <br><br>
+                Jab tumhara mann ho, mujhse baat kar lena.
+                Tumhari feelings mere liye important hain. ❤️
+            </p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    Made with ❤️ for Anisha
+    <br>
+    <small>From someone who owes you a proper reply! 😅</small>
+</footer>
+
+<script>
+function go(id) {
+    document.getElementById(id).scrollIntoView({
+        behavior: "smooth"
+    });
+}
+
+function showMessage() {
+    document.getElementById("finalMessage").style.display = "block";
+    hearts(30);
+}
+
+function hearts(total) {
+    for(let i=0; i<total; i++) {
+        let h = document.createElement("div");
+        h.className = "heart";
+
+        let symbols = ["❤️","💗","💕","🌸","💖"];
+        h.innerHTML = symbols[
+            Math.floor(Math.random()*symbols.length)
+        ];
+
+        h.style.left = Math.random()*100 + "vw";
+        h.style.animationDuration = (3+Math.random()*4)+"s";
+
+        document.body.appendChild(h);
+
+        setTimeout(() => h.remove(),7000);
+    }
+}
+
+setInterval(() => hearts(2),1800);
+</script>
+
+</body>
+</html>
